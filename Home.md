@@ -6,6 +6,10 @@
 
 ## [ARFrame](https://developer.apple.com/documentation/arkit/arframe)
 
+- [camera](#arcamera)
+
+## [ARCamera](https://developer.apple.com/documentation/arkit/arcamera)
+
 ## [ARConfiguration](https://developer.apple.com/documentation/arkit/arconfiguration)
 
 ### [ARWorldTrackingConfiguration](https://developer.apple.com/documentation/arkit/arworldtrackingconfiguration)
