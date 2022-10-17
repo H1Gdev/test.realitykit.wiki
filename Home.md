@@ -10,6 +10,7 @@
 
 ## [ARCamera](https://developer.apple.com/documentation/arkit/arcamera)
 
+- imageResolution
 - intrinsics
 
 ## [ARConfiguration](https://developer.apple.com/documentation/arkit/arconfiguration)
