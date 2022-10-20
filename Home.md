@@ -52,6 +52,16 @@
 
 ## [Scene](https://developer.apple.com/documentation/realitykit/scene)
 
+- anchors
+
+## [Entity](https://developer.apple.com/documentation/realitykit/entity)
+
+### [AnchorEntity](https://developer.apple.com/documentation/realitykit/anchorentity)
+
+#### [HasAnchoring](https://developer.apple.com/documentation/realitykit/hasanchoring)
+
+### [ModelEntity](https://developer.apple.com/documentation/realitykit/modelentity)
+
 # [Swift](https://www.swift.org/)
 
 ## [SwiftUI](https://developer.apple.com/xcode/swiftui/)
