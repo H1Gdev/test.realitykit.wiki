@@ -7,6 +7,7 @@
 ## [ARFrame](https://developer.apple.com/documentation/arkit/arframe)
 
 - [camera](#arcamera)
+- capturedImage
 
 ## [ARCamera](https://developer.apple.com/documentation/arkit/arcamera)
 
