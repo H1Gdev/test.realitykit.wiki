@@ -47,7 +47,7 @@
 - [cameraMode](https://developer.apple.com/documentation/realitykit/arview/cameramode-swift.enum)
   - ar
   - nonAR
-    - [thread](https://developer.apple.com/forums/thread/122229)
+    - [How to use](https://developer.apple.com/forums/thread/122229)
 - [scene](#scene)
 
 ## [Scene](https://developer.apple.com/documentation/realitykit/scene)
