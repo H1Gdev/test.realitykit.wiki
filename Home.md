@@ -17,6 +17,26 @@
 
 ### [ARWorldTrackingConfiguration](https://developer.apple.com/documentation/arkit/arworldtrackingconfiguration)
 
+## [ARAnchor](https://developer.apple.com/documentation/arkit/aranchor)
+
+### [ARPlaneAnchor](https://developer.apple.com/documentation/arkit/arplaneanchor)
+
+### [ARMeshAnchor](https://developer.apple.com/documentation/arkit/armeshanchor)
+
+### [ARImageAnchor](https://developer.apple.com/documentation/arkit/arimageanchor)
+
+### [ARObjectAnchor](https://developer.apple.com/documentation/arkit/arobjectanchor)
+
+### [ARBodyAnchor](https://developer.apple.com/documentation/arkit/arbodyanchor)
+
+### [ARFaceAnchor](https://developer.apple.com/documentation/arkit/arfaceanchor)
+
+### [ARGeoAnchor](https://developer.apple.com/documentation/arkit/argeoanchor)
+
+### [ARParticipantAnchor](https://developer.apple.com/documentation/arkit/arparticipantanchor)
+
+### [ARAppClipCodeAnchor](https://developer.apple.com/documentation/arkit/arappclipcodeanchor)
+
 # [RealityKit](https://developer.apple.com/documentation/realitykit/)
 
 ## [ARView](https://developer.apple.com/documentation/realitykit/arview)
