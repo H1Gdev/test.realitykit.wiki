@@ -8,6 +8,7 @@
 
 - [camera](#arcamera)
 - capturedImage
+- exifData
 
 ## [ARCamera](https://developer.apple.com/documentation/arkit/arcamera)
 
