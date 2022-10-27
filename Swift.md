@@ -2,5 +2,6 @@
 
 ## [SwiftUI](https://developer.apple.com/xcode/swiftui/)
 
-- [NavigationView](https://developer.apple.com/documentation/swiftui/navigationview)
+- [NavigationStack](https://developer.apple.com/documentation/swiftui/navigationstack)
+- [NavigationSplitView](https://developer.apple.com/documentation/swiftui/navigationsplitview)
 - [NavigationLink](https://developer.apple.com/documentation/swiftui/navigationlink)
