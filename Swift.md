@@ -4,7 +4,7 @@
 
 ### [Closures](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)
 
-- By default `self` is **strong reference cycle**.
+- By default `self` is **strong reference cycle**...
 
 ## [SwiftUI](https://developer.apple.com/xcode/swiftui/)
 
