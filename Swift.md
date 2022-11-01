@@ -1,5 +1,11 @@
 # [Swift](https://www.swift.org/)
 
+## Language
+
+### [Closures](https://docs.swift.org/swift-book/LanguageGuide/Closures.html)
+
+- By default `self` is **strong reference cycle**.
+
 ## [SwiftUI](https://developer.apple.com/xcode/swiftui/)
 
 - [NavigationStack](https://developer.apple.com/documentation/swiftui/navigationstack)
