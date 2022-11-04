@@ -8,6 +8,14 @@
 
 ## [SwiftUI](https://developer.apple.com/xcode/swiftui/)
 
+### Structure
+
+- [App](https://developer.apple.com/documentation/swiftui/app)
+  - [Scene](https://developer.apple.com/documentation/swiftui/scene)
+    - [View](https://developer.apple.com/documentation/swiftui/view)
+
+### Views
+
 - [NavigationStack](https://developer.apple.com/documentation/swiftui/navigationstack)
 - [NavigationSplitView](https://developer.apple.com/documentation/swiftui/navigationsplitview)
 - [NavigationLink](https://developer.apple.com/documentation/swiftui/navigationlink)
