@@ -35,6 +35,7 @@ struct UIViewContainer: UIViewRepresentable {
     }
 
     func updateUIView(_ uiView: CameraView, context: Context) {
+        // Update device orientation.
     }
 }
 ```
